@@ -1,0 +1,21 @@
+# env
+.env
+BackEnd/.env
+
+# node
+node_modules
+
+# media
+*.mp3
+*.mp4
+*.wav
+*.m4a
+
+# folders
+images
+audio
+video
+storage
+
+# mac
+.DS_Store
